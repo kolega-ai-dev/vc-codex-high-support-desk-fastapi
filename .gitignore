@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.db
+.pytest_cache/
+uploads/
+test_uploads/
+local_email_outbox.log
+local_webhook_outbox.log
+frontend/node_modules/
+frontend/dist/
